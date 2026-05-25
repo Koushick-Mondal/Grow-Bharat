@@ -1,6 +1,7 @@
 import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 import { AnimatePresence } from 'framer-motion';
 import { ReactLenis } from 'lenis/react';
+import { Analytics as VercelAnalytics } from '@vercel/analytics/react';
 import Layout from './components/layout/Layout';
 import PageWrapper from './components/layout/PageWrapper';
 
@@ -51,6 +52,7 @@ function App() {
       <Router>
         <AnimatedRoutes />
       </Router>
+      <VercelAnalytics />
     </ReactLenis>
   );
 }
