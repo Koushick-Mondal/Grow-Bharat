@@ -3,9 +3,10 @@ import { motion } from 'framer-motion';
 import { Search, Star, Video, Calendar, ShieldCheck } from 'lucide-react';
 
 const mentorsData = [
-  { id: 1, name: 'Koushick Mondal', role: 'Founder & Software Engineer', company: 'GrowBharat', skills: ['Full-Stack', 'UI/UX', 'System Design'], rating: 5.0, reviews: 450, avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Koushick', verified: true, price: '$0 (Free)', waNumber: '918900500157' },
-  { id: 2, name: 'Roshni Sonar', role: 'Mentor & Developer', company: 'Tech Industry', skills: ['Frontend', 'JavaScript', 'Mentorship'], rating: 4.9, reviews: 120, avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Roshni', verified: true, price: '$0 (Free)', waNumber: '919669930622' },
-  { id: 3, name: 'Ritam Majumdar', role: 'Tech Lead & Mentor', company: 'Tech Industry', skills: ['Backend', 'System Architecture', 'Career Guidance'], rating: 5.0, reviews: 185, avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Ritam', verified: true, price: '$0 (Free)', waNumber: '918100501748' },
+  { id: 1, name: 'Koushick Mondal', role: 'Founder & Software Engineer', company: 'GrowBharat', skills: ['Full-Stack', 'UI/UX', 'System Design'], rating: 5.0, reviews: 450, avatar: '/koushick.png', verified: true, price: '$0 (Free)', waNumber: '918900500157' },
+  { id: 2, name: 'Priyeshi Kumari', role: 'Mentor & Developer', company: 'Tech Industry', skills: ['Frontend', 'JavaScript', 'Mentorship'], rating: 4.9, reviews: 120, avatar: '/priyeshi.jpeg', verified: true, price: '$0 (Free)', waNumber: '919304928912' },
+  { id: 3, name: 'Ritam Majumdar', role: 'Tech Lead & Mentor', company: 'Tech Industry', skills: ['Backend', 'System Architecture', 'Career Guidance'], rating: 5.0, reviews: 185, avatar: '/ritam.png', verified: true, price: '$0 (Free)', waNumber: '918100501748' },
+  { id: 4, name: 'Roshni Sonar', role: 'Mentor & Developer', company: 'Tech Industry', skills: ['Backend', 'System Architecture', 'Career Guidance'], rating: 5.0, reviews: 185, avatar: '/rosnisonar.jpeg', verified: true, price: '$0 (Free)', waNumber: '919669930622' },
 ];
 
 const Mentors = () => {
