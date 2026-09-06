@@ -51,7 +51,8 @@ const Footer = () => {
         <div className="border-t border-white/5 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
           <div className="flex flex-col gap-1 text-center md:text-left">
             <p>© {new Date().getFullYear()} GrowBharat OS. All rights reserved.</p>
-            <p className="font-medium text-gray-400">Architected & Built by <span className="text-primary font-bold">Koushick Mondal</span>, Founder and CEO of GrowBharat</p>
+            <p className="font-medium text-gray-400">Architected & Built by <span className="text-primary font-bold">Koushick Mondal</span>, Founder and CEO of GrowBharat</p> 
+            <p className="font-medium text-gray-400">AI Engineering and Intelligent Systems by <span className="text-primary font-bold">Jithu Jayan</span>, AI Engineer at GrowBharat</p>
           </div>
           <div className="flex items-center gap-2 mt-4 md:mt-0">
             <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>

@@ -1,36 +1,34 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #00f0ff; /* Neon Cyan */
-  --color-secondary: #7000ff; /* Electric Purple */
-  --color-accent: #ff0055; /* Neon Pink */
-  
-  --color-background-dark: #050511; /* Deep space navy */
-  --color-background-light: #f4f5f7;
-  
-  --color-surface-dark: #0a0a1f; /* Slightly lighter navy for cards */
-  --color-surface-light: #ffffff;
+  --color-primary: #0A84FF;
+  --color-secondary: #64D2FF;
+  --color-accent: #FF453A;
 
-  --font-sans: 'Outfit', 'Inter', system-ui, sans-serif;
-  
-  /* Custom Animations */
-  --animate-float: float 6s ease-in-out infinite;
-  --animate-pulse-glow: pulse-glow 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --color-background-dark: #0B0B0F;
+  --color-background-light: #F2F2F7;
+
+  --color-surface-dark: #1C1C1E;
+  --color-surface-light: #FFFFFF;
+
+  --font-sans: 'Inter', system-ui, sans-serif;
 }
 
 @layer base {
   :root {
-    --background: #050511;
-    --foreground: #f8fafc;
-    --card-bg: rgba(255, 255, 255, 0.03);
-    --border-color: rgba(255, 255, 255, 0.08);
+    --background: #0B0B0F;
+    --foreground: #F5F5F7;
+    --glass-tint: rgba(255, 255, 255, 0.06);
+    --glass-border: rgba(255, 255, 255, 0.12);
+    --glass-highlight: rgba(255, 255, 255, 0.25);
   }
-  
+
   .light {
-    --background: #f4f5f7;
-    --foreground: #0f172a;
-    --card-bg: rgba(255, 255, 255, 0.8);
-    --border-color: rgba(0, 0, 0, 0.05);
+    --background: #F2F2F7;
+    --foreground: #1D1D1F;
+    --glass-tint: rgba(255, 255, 255, 0.55);
+    --glass-border: rgba(255, 255, 255, 0.6);
+    --glass-highlight: rgba(255, 255, 255, 0.8);
   }
 
   body {
@@ -39,67 +37,50 @@
     font-family: var(--font-sans);
     overflow-x: hidden;
   }
-
-  ::selection {
-    background: rgba(0, 240, 255, 0.3);
-    color: white;
-  }
-
-  ::-webkit-scrollbar {
-    width: 8px;
-  }
-
-  ::-webkit-scrollbar-track {
-    background: var(--background);
-  }
-
-  ::-webkit-scrollbar-thumb {
-    background: rgba(255, 255, 255, 0.1);
-    border-radius: 10px;
-  }
-
-  ::-webkit-scrollbar-thumb:hover {
-    background: rgba(0, 240, 255, 0.5);
-    box-shadow: 0 0 10px rgba(0, 240, 255, 0.5);
-  }
 }
 
 @layer utilities {
+  .glass {
+    background-color: var(--glass-tint);
+    backdrop-filter: blur(24px) saturate(160%);
+    -webkit-backdrop-filter: blur(24px) saturate(160%);
+    border: 1px solid var(--glass-border);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.18), inset 0 1px 0 var(--glass-highlight);
+  }
+
   .glass-card {
-    background-color: var(--card-bg);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border: 1px solid var(--border-color);
+    background-color: var(--glass-tint);
+    backdrop-filter: blur(24px) saturate(160%);
+    -webkit-backdrop-filter: blur(24px) saturate(160%);
+    border: 1px solid var(--glass-border);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.18), inset 0 1px 0 var(--glass-highlight);
+    border-radius: 1.5rem;
   }
 
-  .neon-text-primary {
-    text-shadow: 0 0 10px rgba(0, 240, 255, 0.5), 0 0 20px rgba(0, 240, 255, 0.3);
+  .glass-nav {
+    background-color: var(--glass-tint);
+    backdrop-filter: blur(24px) saturate(160%);
+    -webkit-backdrop-filter: blur(24px) saturate(160%);
+    border-bottom: 1px solid var(--glass-border);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.18), inset 0 1px 0 var(--glass-highlight);
   }
 
-  .neon-text-secondary {
-    text-shadow: 0 0 10px rgba(112, 0, 255, 0.5), 0 0 20px rgba(112, 0, 255, 0.3);
+  .glass-button {
+    background-color: var(--glass-tint);
+    backdrop-filter: blur(24px) saturate(160%);
+    -webkit-backdrop-filter: blur(24px) saturate(160%);
+    border: 1px solid var(--glass-border);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.18), inset 0 1px 0 var(--glass-highlight);
+    border-radius: 9999px;
+    transition: transform 0.15s ease;
   }
 
-  .neon-border-primary {
-    box-shadow: 0 0 15px rgba(0, 240, 255, 0.3), inset 0 0 10px rgba(0, 240, 255, 0.1);
-    border-color: rgba(0, 240, 255, 0.5);
-  }
-
-  .text-gradient {
-    background-clip: text;
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-image: linear-gradient(to right, #00f0ff, #7000ff);
+  .glass-button:active {
+    transform: scale(0.95);
   }
 }
 
-@keyframes float {
-  0% { transform: translateY(0px); }
-  50% { transform: translateY(-20px); }
-  100% { transform: translateY(0px); }
-}
-
-@keyframes pulse-glow {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.8; transform: scale(1.05); }
+@keyframes ticker-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
 }

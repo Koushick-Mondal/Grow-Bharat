@@ -7,7 +7,7 @@ const Navbar = () => {
     <motion.nav
       initial={{ y: -100 }}
       animate={{ y: 0 }}
-      className="fixed top-0 w-full z-50 bg-background-dark/50 backdrop-blur-xl border-b border-white/5"
+      className="fixed top-0 w-full z-50 glass-nav"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
@@ -27,7 +27,7 @@ const Navbar = () => {
             <Link to="/mentors" className="text-sm font-medium text-gray-300 hover:text-white transition-colors cursor-none">Mentors</Link>
             <div className="flex items-center space-x-4 ml-4">
               <MagneticButton>
-                <a href="https://wa.me/918900500157?text=Hi%21%20I%20want%20to%20join%20the%20GrowBharat%20community." target="_blank" rel="noopener noreferrer" className="px-6 py-2.5 rounded-xl font-bold text-sm bg-gradient-to-r from-[#25D366] to-[#128C7E] text-white hover:scale-105 transition-all shadow-[0_0_20px_rgba(37,211,102,0.3)] hover:shadow-[0_0_30px_rgba(37,211,102,0.5)] flex items-center gap-2 cursor-none">
+                <a href="https://wa.me/918900500157?text=Hi%21%20I%20want%20to%20join%20the%20GrowBharat%20community." target="_blank" rel="noopener noreferrer" className="px-6 py-2.5 glass-button font-bold text-sm text-primary flex items-center gap-2 cursor-none">
                   Join Community
                 </a>
               </MagneticButton>

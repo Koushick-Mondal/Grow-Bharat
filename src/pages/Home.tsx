@@ -1,11 +1,11 @@
 import { useEffect, useRef, useCallback } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { 
-  Rocket, Code2, BrainCircuit, Shield, 
-  Smartphone, Palette, Database, MessageSquare, 
+import {
+  Rocket, Code2, BrainCircuit, Shield,
+  Smartphone, Palette, Database, MessageSquare,
   HeartHandshake, ChevronRight, Briefcase,
-  Cloud, TerminalSquare, Hexagon, Gamepad2, Wifi, 
+  Cloud, TerminalSquare, Hexagon, Gamepad2, Wifi,
   Glasses, Terminal, Bot, Atom, Layers
 } from 'lucide-react';
 import gsap from 'gsap';
@@ -16,7 +16,6 @@ import type { Engine } from "tsparticles-engine";
 import Tilt from 'react-parallax-tilt';
 
 // Section Components
-import LiveTicker from '../components/home/LiveTicker';
 import ConfusedGuidance from '../components/home/ConfusedGuidance';
 import AIChatbotPreview from '../components/home/AIChatbotPreview';
 import DomainQuiz from '../components/home/DomainQuiz';
@@ -77,8 +76,7 @@ const Home = () => {
 
   return (
     <div ref={scrollRef} className="relative w-full overflow-hidden bg-background-dark text-white">
-      <LiveTicker />
-      
+
       {/* Background Orbs */}
       <div className="fixed inset-0 z-0 overflow-hidden pointer-events-none mix-blend-screen opacity-30">
         <div className="absolute top-[10%] left-[10%] w-[50vw] h-[50vw] bg-primary/30 rounded-full blur-[150px] animate-[spin_20s_linear_infinite]"></div>
@@ -106,7 +104,7 @@ const Home = () => {
       />
 
       {/* 1. Hero Section */}
-      <section ref={heroRef} className="relative min-h-screen flex flex-col items-center justify-center px-4 z-10 pt-20">
+      <section ref={heroRef} className="relative min-h-screen flex flex-col items-center justify-center px-4 z-10">
         <div className="max-w-5xl mx-auto text-center">
           <motion.div initial={{ scale: 0, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} className="mb-6">
             <span className="px-4 py-2 rounded-full border border-primary/30 bg-primary/10 text-primary text-xs font-black tracking-widest uppercase">
@@ -122,7 +120,7 @@ const Home = () => {
           <motion.p initial={{ y: 20, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ delay: 0.2 }} className="text-xl text-gray-400 mb-10 max-w-2xl mx-auto">
             From students, for students. Connect instantly with seniors and mentors via WhatsApp. No signups. No friction. Just real help.
           </motion.p>
-          
+
           <motion.div initial={{ y: 20, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ delay: 0.3 }} className="flex flex-col sm:flex-row justify-center items-center gap-4">
             <a href="#domains" className="px-8 py-4 rounded-xl bg-white text-background-dark font-bold hover:scale-105 transition-transform flex items-center gap-2">
               Explore Domains <Rocket className="w-5 h-5" />
@@ -195,12 +193,12 @@ const Home = () => {
               View All Mentors
             </Link>
           </div>
-          
+
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
-              { name: 'Koushick Mondal', role: 'Founder', img: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Koushick', waNumber: '918900500157' },
-              { name: 'Roshni Sonar', role: 'Mentor & Dev', img: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Roshni', waNumber: '919669930622' },
-              { name: 'Ritam Majumdar', role: 'Tech Lead', img: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Ritam', waNumber: '918100501748' }
+              { name: 'Koushick Mondal', role: 'Founder', img: '/koushick.png', waNumber: '918900500157' },
+              { name: 'Priyeshi Kumari', role: 'Mentor & Dev', img: '/rosni.jpeg', waNumber: '919669930622' },
+              { name: 'Ritam Majumdar', role: 'Tech Lead', img: '/ritam.png', waNumber: '918100501748' }
             ].map((m, i) => (
               <div key={i} className="p-6 rounded-3xl glass-card border border-white/10 text-center hover:-translate-y-2 transition-transform duration-300">
                 <img src={m.img} alt={m.name} className="w-24 h-24 mx-auto rounded-2xl bg-white/5 border border-white/10 mb-4" />
@@ -234,7 +232,7 @@ const Home = () => {
             <h2 className="text-4xl font-black mb-4">The Power of <span className="text-primary">Community</span></h2>
             <p className="text-gray-400">Why do students fail? Lack of consistency, no mentorship, and fear of starting. Our community solves this.</p>
           </div>
-          
+
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center mb-16">
             <div>
               <div className="text-5xl font-black text-primary mb-2">5,000+</div>
@@ -249,7 +247,7 @@ const Home = () => {
               <div className="text-gray-400 font-medium">Peer Support</div>
             </div>
           </div>
-          
+
           {/* Anonymous Help Integrated here */}
           <div className="max-w-3xl mx-auto text-center p-8 rounded-3xl glass-card border border-red-500/20">
             <HeartHandshake className="w-12 h-12 text-red-500 mx-auto mb-4 drop-shadow-[0_0_10px_rgba(239,68,68,0.5)]" />
