@@ -197,8 +197,9 @@ const Home = () => {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
               { name: 'Koushick Mondal', role: 'Founder', img: '/koushick.png', waNumber: '918900500157' },
-              { name: 'Priyeshi Kumari', role: 'Mentor & Dev', img: '/rosni.jpeg', waNumber: '919669930622' },
-              { name: 'Ritam Majumdar', role: 'Tech Lead', img: '/ritam.png', waNumber: '918100501748' }
+              { name: 'Priyeshi Kumari', role: 'Mentor & Dev', img: '/priyeshi.jpeg', waNumber: '919304928912' },
+              { name: 'Ritam Majumdar', role: 'Tech Lead', img: '/ritam.png', waNumber: '918100501748' },
+              { name: 'Roshni Sonar', role: 'Mentor & Dev', img: '/rosnisonar.jpeg', waNumber: '919669930622' },
             ].map((m, i) => (
               <div key={i} className="p-6 rounded-3xl glass-card border border-white/10 text-center hover:-translate-y-2 transition-transform duration-300">
                 <img src={m.img} alt={m.name} className="w-24 h-24 mx-auto rounded-2xl bg-white/5 border border-white/10 mb-4" />
